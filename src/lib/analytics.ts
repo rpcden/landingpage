@@ -63,8 +63,8 @@ function createMetaPixelProvider(id: string): Provider {
       const fbq = (window as unknown as { fbq?: FbqFn }).fbq;
       if (!fbq) return;
       fbq("trackCustom", META_EVENT_NAMES[event]);
-      // Custom event only — avoid standard conversion labels that could
-      // misrepresent a WhatsApp hand-off as a purchase or signup.
+      // Standard event Meta understands for "started a conversation".
+      if (event === "whatsapp_redirect_clicked") fbq("track", "Contact");
     },
   };
 }
@@ -113,17 +113,6 @@ export function setConsent(next: "granted" | "denied") {
     buffer.splice(0).forEach(dispatch);
   } else {
     buffer.length = 0;
-  }
-}
-
-/** Clears the saved choice so the consent banner can be shown again. */
-export function resetConsentChoice() {
-  consent = "unknown";
-  buffer.length = 0;
-  try {
-    window.localStorage.removeItem(CONSENT_KEY);
-  } catch {
-    // ignore
   }
 }
 

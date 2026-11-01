@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import { LegalPage } from "@/components/LegalPage";
-import { SITE } from "@/lib/config";
 
 export const metadata: Metadata = {
   title: "Terms & Conditions",
-  description: "The terms for using the RPCDEN website and community.",
+  description: "The terms for using the RPCDEN website.",
   alternates: { canonical: "/terms" },
 };
 
@@ -12,26 +11,12 @@ export default function TermsPage() {
   return (
     <LegalPage title="Terms & Conditions">
       <section>
-        <h2>What RPCDEN is</h2>
-        <p>
-          RPCDEN is a community for people who enjoy poker strategy,
-          recreational gameplay and learning together. This website explains
-          that activity and, if you qualify, helps you start a WhatsApp
-          conversation with our team. {SITE.recreationalDisclosure}
-        </p>
-        <p>
-          Nothing on this site is an offer of gambling services, betting,
-          investment, or guaranteed winnings. Community discussions and
-          recreational games are subject to the rules we share in chat.
-        </p>
-      </section>
-
-      <section>
         <h2>Using this site</h2>
         <p>
-          By using this site you agree to these terms. The site is a
-          qualification step before a WhatsApp conversation. It is not a
-          contract to provide any particular game, prize, or outcome.
+          By using this site you agree to these terms. This site is a short
+          qualification step before a WhatsApp conversation with us. It is not an
+          offer of any product, and nothing here promises prizes, winnings or
+          any particular outcome.
         </p>
       </section>
 
@@ -41,41 +26,25 @@ export default function TermsPage() {
           <li>You must be 18 or older.</li>
           <li>
             You must be legally allowed to take part under the laws where you
-            live. In India, rules can differ by state and may change; you are
-            responsible for checking them, including under the Promotion and
-            Regulation of Online Gaming Act, 2025 and related rules as they
-            apply to you.
+            live. Rules differ between countries and regions, and you are
+            responsible for checking them.
           </li>
           <li>
-            You should already know how to play Poker. This experience is not
-            designed for complete beginners.
+            You must already know how to play Poker. This experience is not
+            designed for beginners.
           </li>
         </ul>
         <p>
-          Selecting &quot;Yes, I know how to play Poker&quot; or ticking the
-          eligibility box does not by itself establish legal eligibility. Your
-          confirmations must be truthful. We may stop a conversation if they
-          turn out not to be.
-        </p>
-      </section>
-
-      <section>
-        <h2>Regulatory status</h2>
-        <p>
-          Unless we publish verified documentation on this site, RPCDEN is not
-          represented as licensed, registered, authorised or approved by any
-          regulator or by Meta. Whether registration or recognition is required
-          for your activity depends on facts and law — obtain professional
-          legal advice in India before advertising or operating.
+          Confirming these points when asked must be truthful. We may stop a
+          conversation if they turn out not to be.
         </p>
       </section>
 
       <section>
         <h2>Availability</h2>
         <p>
-          We may change, pause or stop this site or community access at any
-          time. We do not promise that it will always be available or free of
-          errors.
+          We may change, pause or stop this site at any time. We do not promise
+          that it will always be available or free of errors.
         </p>
       </section>
 
@@ -91,8 +60,7 @@ export default function TermsPage() {
         <h2>Liability</h2>
         <p>
           To the extent the law allows, we are not liable for losses that come
-          from using this site or relying on its content. These terms are not
-          legal advice.
+          from using this site or relying on its content.
         </p>
       </section>
     </LegalPage>

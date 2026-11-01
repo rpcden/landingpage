@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "RPCDEN — A Community for Poker Enthusiasts";
+export const alt = "RPCDEN — Where Strategy Meets the Table.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -45,10 +45,10 @@ export default function OpengraphImage() {
           RPCDEN
         </div>
         <div style={{ marginTop: 18, fontSize: 38, color: "#F5F5F5" }}>
-          A Community for Poker Enthusiasts
+          Where Strategy Meets the Table.
         </div>
         <div style={{ marginTop: 36, fontSize: 24, color: "#9CA3AF" }}>
-          Free recreational · Adults 18+ only
+          Adults 18+ only
         </div>
       </div>
     ),

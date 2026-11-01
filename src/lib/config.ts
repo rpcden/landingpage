@@ -1,15 +1,12 @@
 export const SITE = {
   name: "RPCDEN",
-  tagline: "A Community for Poker Enthusiasts",
+  tagline: "Where Strategy Meets the Table.",
   description:
-    "Connect with people who enjoy poker strategy, recreational gameplay and learning together.",
-  /** Shown on the landing page — must match how the community actually operates. */
-  recreationalDisclosure:
-    "RPCDEN is intended for free recreational participation. No deposits, entry fees, wagering, cash prizes or monetary rewards are offered.",
+    "RPCDEN is for people who already know how to play Poker. Answer one quick question to continue. Adults 18+ only.",
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://rpcden.divdev.in").replace(
     /\/+$/,
     "",
   ),
   year: 2026,
-  legalUpdated: "1 November 2026",
+  legalUpdated: "31 October 2026",
 } as const;

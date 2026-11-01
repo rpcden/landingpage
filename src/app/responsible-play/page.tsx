@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import { LegalPage } from "@/components/LegalPage";
-import { SITE } from "@/lib/config";
 
 export const metadata: Metadata = {
   title: "Responsible Play",
-  description: "Guidance for enjoying poker responsibly in a recreational community.",
+  description: "Guidance for playing Poker responsibly.",
   alternates: { canonical: "/responsible-play" },
 };
 
@@ -12,47 +11,40 @@ export default function ResponsiblePlayPage() {
   return (
     <LegalPage title="Responsible Play">
       <section>
-        <h2>Recreational first</h2>
+        <h2>Play for enjoyment</h2>
         <p>
-          RPCDEN is meant for enjoyment and learning. {SITE.recreationalDisclosure}{" "}
-          Treat poker as a pastime, not a way to solve money worries or earn
-          income.
+          Poker should be a pastime, not a way to make money or solve money
+          worries. If it stops being enjoyable, step away.
         </p>
       </section>
 
       <section>
         <h2>Healthy habits</h2>
         <ul>
-          <li>Set time limits before you play or chat, and stick to them.</li>
-          <li>Take regular breaks. Do not play when upset, tired or impaired.</li>
-          <li>
-            If any game involves points or chips, use them only as agreed in
-            the community — not as a substitute for real-money gambling.
-          </li>
-          <li>Be honest about your experience level and eligibility.</li>
-          <li>Step away if it stops being fun.</li>
+          <li>Decide your time and spending limits before you start, and keep to them.</li>
+          <li>Only use money you can comfortably afford to lose.</li>
+          <li>Never try to win back losses.</li>
+          <li>Take regular breaks, and never play when upset, tired or drinking.</li>
+          <li>Keep track of how much time you spend.</li>
         </ul>
       </section>
 
       <section>
         <h2>Adults only, and only where it&apos;s legal</h2>
         <p>
-          RPCDEN is for people aged 18 and over. Rules about poker and online
-          games differ by country and, in India, by state. Check the law where
-          you live before you take part, including under current central and
-          state rules.
+          RPCDEN is for people aged 18 and over. Rules about Poker differ by
+          country and region, so check the law where you live before you take
+          part.
         </p>
       </section>
 
       <section>
-        <h2>If play or gaming feels out of control</h2>
+        <h2>If it stops feeling in your control</h2>
         <p>
-          Signs can include hiding how much you play, neglecting work or
-          relationships, or feeling anxious when you cannot play. If this sounds
-          familiar, talk to someone you trust or a qualified counsellor or
-          health professional. In India, you can also reach national helplines
-          for mental health support; verify current numbers with official
-          sources.
+          Signs include hiding how much you play, borrowing to play, or feeling
+          anxious when you can&apos;t. If this sounds familiar, talk to someone
+          you trust or a qualified counsellor or health professional. Asking for
+          help early makes a difference.
         </p>
       </section>
     </LegalPage>

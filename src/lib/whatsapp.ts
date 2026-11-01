@@ -26,7 +26,5 @@ export function getWhatsAppUrl(): string | null {
   const base = `https://wa.me/${digits}`;
   const message = (process.env.NEXT_PUBLIC_WHATSAPP_MESSAGE ?? "").trim();
 
-  // Prefilled text must honestly describe the community — no prize, betting,
-  // or "win" language unless that matches the actual WhatsApp conversation.
   return message ? `${base}?text=${encodeURIComponent(message)}` : base;
 }
