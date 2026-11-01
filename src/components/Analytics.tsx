@@ -9,6 +9,7 @@ import {
   trackLandingOnce,
   type Consent,
 } from "@/lib/analytics";
+import { RESET_EVENT } from "@/components/CookiePreferences";
 
 /**
  * Fires the "landing viewed" event and, only when a Meta Pixel is configured,
@@ -20,6 +21,10 @@ export function Analytics() {
   useEffect(() => {
     setDecision(initAnalytics());
     trackLandingOnce();
+
+    const onReset = () => setDecision("unknown");
+    window.addEventListener(RESET_EVENT, onReset);
+    return () => window.removeEventListener(RESET_EVENT, onReset);
   }, []);
 
   if (!analyticsEnabled || decision !== "unknown") return null;
@@ -39,7 +44,10 @@ export function Analytics() {
         className="fixed inset-x-3 bottom-3 z-50 mx-auto max-w-lg rounded-xl border border-gold/30 bg-[#0c1412]/95 p-3 text-xs shadow-[0_20px_50px_-12px_rgba(0,0,0,0.9)]"
       >
         <p className="leading-relaxed text-paper/90">
-          We use Meta Pixel to measure our ads. It may set cookies.{" "}
+          We use Meta Pixel (ID configured for this site) to measure ad
+          performance. It may set cookies and receive anonymous interaction
+          events (such as button choices). No personal details are typed into
+          this site.{" "}
           <Link
             href="/privacy"
             className="text-gold underline underline-offset-2"

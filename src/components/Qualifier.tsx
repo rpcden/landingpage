@@ -119,10 +119,10 @@ export function Qualifier() {
               <div className="mt-7 flex flex-col gap-3">
                 <button type="button" onClick={onYes} className={btnPrimary}>
                   <Spade className="size-5" fill="currentColor" strokeWidth={1.5} />
-                  YES, I KNOW POKER
+                  Yes, I know how to play Poker
                 </button>
                 <button type="button" onClick={onNo} className={btnGhost}>
-                  NO, I&apos;M NEW
+                  No, I&apos;m new to Poker
                 </button>
               </div>
             </>
@@ -139,8 +139,10 @@ export function Qualifier() {
                 One last check
               </h2>
               <p className="mt-3 text-center text-sm text-mist">
-                RPCDEN is for adults who are legally allowed to take part where
-                they live.
+                RPCDEN is a free recreational community for adults who are
+                legally allowed to take part where they live (including under
+                applicable state laws in India). Knowing Poker does not by
+                itself mean you are eligible.
               </p>
 
               <label
@@ -166,9 +168,16 @@ export function Qualifier() {
                 </span>
                 <span className="text-sm leading-relaxed text-paper/90">
                   I confirm that I am 18 or older and legally allowed to take
-                  part under the laws where I live.
+                  part under the laws where I live, including any rules that
+                  apply to poker or online games in my state or territory.
                 </span>
               </label>
+
+              <p className="mt-4 text-center text-xs leading-relaxed text-mist">
+                The next step opens WhatsApp in your browser or app so you can
+                message our community team. You will leave this website when
+                you tap the button below.
+              </p>
 
               {showHint && (
                 <p
@@ -187,7 +196,7 @@ export function Qualifier() {
                 className={`${btnPrimary} mt-5 ${confirmed ? "" : "opacity-60"}`}
               >
                 <MessageCircle className="size-5" strokeWidth={2} />
-                CONFIRM AND CONTINUE
+                Open WhatsApp to continue
               </button>
 
               <div className="mt-3 flex items-center justify-between">

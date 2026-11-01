@@ -100,7 +100,7 @@ Events tracked: landing viewed, YES selected, NO selected, eligibility confirmed
 - Set `NEXT_PUBLIC_META_PIXEL_ID` to enable. Leave it empty and nothing loads, no banner shows.
 - When enabled, a small consent banner appears. **The Meta Pixel loads only after the visitor taps Accept.** Events fired before the choice are held in memory, then sent on Accept or discarded on Decline.
 - Only event names are sent. No personal data is collected on the site.
-- In Meta Events Manager you will see custom events (`LandingViewed`, `YesSelected`, `NoSelected`, `EligibilityConfirmed`, `WhatsAppRedirectClicked`) plus the standard `Contact` event at redirect.
+- In Meta Events Manager you will see custom events (`LandingViewed`, `YesSelected`, `NoSelected`, `EligibilityConfirmed`, `WhatsAppRedirectClicked`). Standard conversion events (e.g. `Contact`) are not fired automatically — map custom events in Ads Manager if needed.
 - To add another provider (GA4, PostHog…), implement the small `Provider` type in `src/lib/analytics.ts`.
 
 Consent banners and cookie rules vary by country. Check what applies to your audience.
